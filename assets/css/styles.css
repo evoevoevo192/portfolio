@@ -404,6 +404,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   gap: 20px;
 }
 
+.prices__note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
 .price {
   position: relative;
   display: flex;
