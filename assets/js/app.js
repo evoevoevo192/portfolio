@@ -109,7 +109,7 @@
 
   function createCard(work) {
     var card = document.createElement("article");
-    card.className = "card";
+    card.className = "card" + (work.ratio === "4:5" ? " card--45" : "");
 
     var sub = [work.client, work.duration].filter(Boolean).join(" · ");
 
@@ -157,7 +157,9 @@
     var type = work.videoType || "youtube";
 
     if (type === "mp4") {
-      return '<video src="' + esc(work.videoUrl) + '" controls autoplay playsinline></video>';
+      return '<video src="' + esc(work.videoUrl) + '"' +
+        (work.cover ? ' poster="' + esc(work.cover) + '"' : '') +
+        ' controls autoplay playsinline></video>';
     }
 
     if (type === "vk") {
@@ -174,6 +176,7 @@
   function openModal(work) {
     lastFocus = document.activeElement;
     modalVideo.innerHTML = videoMarkup(work);
+    modalVideo.classList.toggle("is-45", work.ratio === "4:5");
 
     var caption = "<strong>" + esc(work.title) + "</strong>";
     if (work.client) caption += " — " + esc(work.client);
@@ -182,6 +185,13 @@
 
     modal.hidden = false;
     document.body.style.overflow = "hidden";
+
+    // Открытие модалки — это действие пользователя, поэтому звук разрешён.
+    var vid = modalVideo.querySelector("video");
+    if (vid) {
+      var p = vid.play();
+      if (p && p.catch) p.catch(function () {});
+    }
 
     var closeBtn = modal.querySelector(".modal__close");
     if (closeBtn) closeBtn.focus();

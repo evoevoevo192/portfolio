@@ -337,6 +337,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   aspect-ratio: 9 / 16;
 }
 
+/* Вертикальные 4:5 — для роликов, снятых под ленту Instagram */
+.card--45 { aspect-ratio: 4 / 5; }
+
 .card__btn {
   position: absolute;
   inset: 0;
@@ -664,12 +667,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   display: block;
 }
 
+.modal__video.is-45 { aspect-ratio: 4 / 5; }
+
 .modal__caption {
-  color: var(--muted);
+  color: rgba(244, 239, 230, 0.72);
   font-size: 14px;
 }
 
-.modal__caption strong { color: var(--text); }
+.modal__caption strong { color: #f4efe6; }
 
 /* ---------- Responsive ---------- */
 
@@ -693,6 +698,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .cta { flex-direction: column; align-items: flex-start; padding: 28px; }
   .btn--big { width: 100%; }
   .card { aspect-ratio: 9 / 14; }
+  .card--45 { aspect-ratio: 4 / 5; }
 }
 
 @media (prefers-reduced-motion: reduce) {
