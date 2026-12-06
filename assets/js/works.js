@@ -46,7 +46,22 @@ const WORKS = [
     featured: true,
     date: "2026-12-06",
   },
-  // ── ПРИМЕР (уберите // в начале строк, чтобы включить) ──────────────
+  {
+    id: 2,
+    title: "Сорок минут без телефона",
+    client: "Грани · демо",
+    category: "barber",
+    categoryLabel: "Барбершопы",
+    duration: "0:17",
+    ratio: "4:5",
+    cover: "assets/covers/barber-grani.jpg",
+    videoUrl: "assets/video/barber-grani-45.mp4",
+    videoType: "mp4",
+    description: "Демо-концепт на стоковых кадрах: тишина, ножницы, один гость. 4:5 для ленты.",
+    featured: false,
+    date: "2026-12-07",
+  },
+  // ── ПРИМЕР (уберите // в начале строки, чтобы включить) ──────────────
   // {
   //   id: 2,
   //   title: "Ролик для кофейни",
