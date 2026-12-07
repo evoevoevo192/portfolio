@@ -35,7 +35,7 @@ const CONFIG = {
   city: "Москва",
   telegram: "",
   telegramHandle: "",
-  email: "evo750@proton.me",
+  email: "evovertikal@gmail.com",
 };
 ```
 
@@ -46,7 +46,7 @@ const CONFIG = {
 ### Правовые страницы
 
 `privacy.html` и `terms.html` — рабочие шаблоны, а не юридическая
-консультация. В них указана почта `evo750@proton.me`. Если меняете
+консультация. В них указана почта `evovertikal@gmail.com`. Если меняете
 почту в `config.js`, поменяйте её и на этих страницах.
 
 Перед серьёзной работой пусть взрослый проверит, нужны ли уведомление

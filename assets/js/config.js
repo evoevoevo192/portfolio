@@ -23,5 +23,5 @@ const CONFIG = {
   telegramHandle: "",
 
   // Почта для связи
-  email: "evo750@proton.me",
+  email: "evovertikal@gmail.com",
 };
