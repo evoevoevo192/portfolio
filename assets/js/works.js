@@ -61,6 +61,21 @@ const WORKS = [
     featured: false,
     date: "2026-12-07",
   },
+  {
+    id: 3,
+    title: "Пока хлеб тёплый",
+    client: "Корка · демо",
+    category: "bakery",
+    categoryLabel: "Пекарни",
+    duration: "0:17",
+    ratio: "4:5",
+    cover: "assets/covers/bakery-korka.jpg",
+    videoUrl: "assets/video/bakery-korka-45.mp4",
+    videoType: "mp4",
+    description: "Демо-концепт на стоковых кадрах: утро в пекарне до открытия, один батон, тёплая корка. 4:5 для ленты.",
+    featured: false,
+    date: "2026-12-08",
+  },
   // ── ПРИМЕР (уберите // в начале строки, чтобы включить) ──────────────
   // {
   //   id: 2,
